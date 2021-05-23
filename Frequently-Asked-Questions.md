@@ -1,6 +1,6 @@
 **Q. Why doesn't my watch show up**
 
-A. Currently, Wearable Extensions only supports Wear OS smartwatches, and you must have the app installed on both devices for it to work.
+A. Currently, Smartwatch Extensions only supports Wear OS smartwatches, and you must have the app installed on both devices for it to work.
 
 ***
 
